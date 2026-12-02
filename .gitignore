@@ -1,0 +1,5 @@
+# Arquivo com senha do banco de dados
+db.properties
+# Arquivos gerados na compilação do projeto
+bin/
+*.class

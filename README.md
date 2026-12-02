@@ -11,4 +11,4 @@ Projeto completo baseado no material do SENAI/SC (Prof. Fernando Sagaz Melo), in
 
 # Autor
 
-Wesley Machado Boldt
+Wesley Machado Boldt https://github.com/wesleymachadoboldt/CrudProdutos
